@@ -1,0 +1,85 @@
+PyTest is Python testing framework hai which is used for automated testing.
+Why we use pytest?
+    Python me pehle unittest framework tha, lekin:
+    Bahut zyada boilerplate code
+    Test suite manually banana padta tha
+    Assertions limited the
+    Setup/Teardown complex tha
+
+Solution (PyTest)
+    PyTest isliye bana taaki:
+        Testing simple ho
+        Kam code me kaam ho
+        Powerful features milen
+
+unittest ki problems solve karne ke liye PyTest bana
+
+How PyTest works:-
+
+1. pytest command run hoti hai
+pytest
+2️.Test discovery hota hai
+Files: test_*.py / *_test.py
+Functions: test_*
+3️. Fixtures identify karta hai
+Test function ke parameters check karta hai
+Matching fixture ko call karta hai
+4️. Setup execute hota hai
+yield se pehle ka code run hota hai
+5️. Test case execute hota hai
+Selenium / logic / API code run hota hai
+6️. Assertions evaluate hoti hain
+assert pass → test PASS
+assert fail → test FAIL (clear message)
+7️. Teardown execute hota hai
+yield ke baad ka code run hota hai
+8️. Result & report generate hoti hai
+PASS / FAIL / SKIP
+
+Running Tests
+
+~ Run all tests:
+pytest
+~ Run specific file:
+pytest test_demo.py
+~ Show print statements:
+pytest -s
+~ Verbose mode:
+pytest -v
+~ Stop on first failure:
+pytest -x
+~ Run specific marker:
+pytest -m smoke
+~ Generate HTML report:
+pytest --html=report.html
+
+
+Benefits of PyTest
+
+1️. Simple & clean syntax
+Normal assert use hota hai
+Kam code, zyada readability
+2️. Auto test discovery
+Test suite manually banane ki zarurat nahi
+Naming follow karo → pytest khud dhundh leta hai
+3️. Powerful fixtures
+Easy setup & teardown
+Browser, DB, login jaise code reuse
+4️. Flexible fixture scope
+function / class / module / session level control
+5️. Better assertion messages
+Fail hone par exact value dikhata hai
+Debugging fast hoti hai
+6️. Data-driven testing easy
+@pytest.mark.parametrize se same test multiple data ke sath
+7️. Test grouping with markers
+smoke, regression, sanity jaise groups
+8️. conftest.py support
+Common fixtures ek jagah
+Import ki zarurat nahi
+9️. Good reporting
+Clear CLI output
+HTML reports supported
+10. Selenium & API friendly
+Industry standard for automation testing
+Scalable frameworks ke liye best
